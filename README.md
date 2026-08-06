@@ -17,7 +17,7 @@
     定时器：Quartz
     数据库：MySql
 
-# 软件截图
+# 软件截图-
 ![000](https://github.com/user-attachments/assets/f5190d41-df08-44b5-848c-821311469e78)
 ![01](https://github.com/user-attachments/assets/24b8d343-def1-4ee4-b1e2-5b6138631172)
 ![02](https://github.com/user-attachments/assets/c46c4cfb-34a2-4bcc-b1b6-2d7beb077cd0)
